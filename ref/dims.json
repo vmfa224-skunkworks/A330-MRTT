@@ -1,0 +1,2289 @@
+{
+ "meta": {
+  "units": "m, deg",
+  "frame": "x = meters AFT of nose tip, y = meters LEFT of centerline, z = meters above fuselage datum line (FDL, center of the 5.64 m circle); fuselage level",
+  "conf_values": [
+   "drawing",
+   "published",
+   "measured-photo",
+   "estimated"
+  ]
+ },
+ "overall": {
+  "length": {
+   "v": 58.82,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "span": {
+   "v": 60.3,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "fuselage_diameter": {
+   "v": 5.64,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "height_mrtt": {
+   "v": 17.4,
+   "src": "Airbus MRTT data sheet",
+   "conf": "published"
+  },
+  "fin_tip_z": {
+   "v": 11.62,
+   "src": "Airbus A330 AC Dec 01/26 p75 VT1 jacked 18.12 minus FDL 6.50",
+   "conf": "drawing"
+  },
+  "ground_z_at_nose_gear": {
+   "v": -5.04,
+   "src": "Airbus A330 AC Dec 01/26 p64 (z=0 is FDL)",
+   "conf": "drawing"
+  },
+  "ground_z_at_main_gear": {
+   "v": -5.21,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "ground_pitch_deg_nose_down": {
+   "v": 0.45,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  }
+ },
+ "fuselage": {
+  "nose_profile": {
+   "v": [
+    {
+     "x": 0.0,
+     "z_top": -0.32,
+     "z_bot": -0.32,
+     "half_width": 0.0
+    },
+    {
+     "x": 0.05,
+     "z_top": -0.08,
+     "z_bot": -0.52,
+     "half_width": 0.19
+    },
+    {
+     "x": 0.1,
+     "z_top": 0.0,
+     "z_bot": -0.61,
+     "half_width": 0.27
+    },
+    {
+     "x": 0.2,
+     "z_top": 0.13,
+     "z_bot": -0.73,
+     "half_width": 0.38
+    },
+    {
+     "x": 0.3,
+     "z_top": 0.22,
+     "z_bot": -0.83,
+     "half_width": 0.47
+    },
+    {
+     "x": 0.5,
+     "z_top": 0.36,
+     "z_bot": -0.99,
+     "half_width": 0.62
+    },
+    {
+     "x": 0.75,
+     "z_top": 0.5,
+     "z_bot": -1.14,
+     "half_width": 0.79
+    },
+    {
+     "x": 1,
+     "z_top": 0.62,
+     "z_bot": -1.27,
+     "half_width": 0.92
+    },
+    {
+     "x": 1.25,
+     "z_top": 0.79,
+     "z_bot": -1.39,
+     "half_width": 1.04
+    },
+    {
+     "x": 1.5,
+     "z_top": 1.01,
+     "z_bot": -1.49,
+     "half_width": 1.15
+    },
+    {
+     "x": 1.75,
+     "z_top": 1.23,
+     "z_bot": -1.59,
+     "half_width": 1.26
+    },
+    {
+     "x": 2,
+     "z_top": 1.44,
+     "z_bot": -1.68,
+     "half_width": 1.37
+    },
+    {
+     "x": 2.5,
+     "z_top": 1.72,
+     "z_bot": -1.84,
+     "half_width": 1.56
+    },
+    {
+     "x": 3,
+     "z_top": 1.92,
+     "z_bot": -1.99,
+     "half_width": 1.74
+    },
+    {
+     "x": 3.5,
+     "z_top": 2.08,
+     "z_bot": -2.13,
+     "half_width": 1.9
+    },
+    {
+     "x": 4,
+     "z_top": 2.22,
+     "z_bot": -2.25,
+     "half_width": 2.05
+    },
+    {
+     "x": 5,
+     "z_top": 2.43,
+     "z_bot": -2.44,
+     "half_width": 2.29
+    },
+    {
+     "x": 6,
+     "z_top": 2.59,
+     "z_bot": -2.58,
+     "half_width": 2.49
+    },
+    {
+     "x": 7,
+     "z_top": 2.7,
+     "z_bot": -2.7,
+     "half_width": 2.63
+    },
+    {
+     "x": 8,
+     "z_top": 2.78,
+     "z_bot": -2.77,
+     "half_width": 2.75
+    },
+    {
+     "x": 9,
+     "z_top": 2.81,
+     "z_bot": -2.82,
+     "half_width": 2.8
+    },
+    {
+     "x": 9.4,
+     "z_top": 2.82,
+     "z_bot": -2.82,
+     "half_width": 2.82
+    }
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64 (side), p601 (width)",
+   "conf": "drawing",
+   "tol": 0.05
+  },
+  "tail_profile": {
+   "v": [
+    {
+     "x": 36.5,
+     "z_top": 2.82,
+     "z_bot": -2.82,
+     "half_width": 2.82
+    },
+    {
+     "x": 38,
+     "z_top": 2.82,
+     "z_bot": -2.79,
+     "half_width": 2.81
+    },
+    {
+     "x": 39,
+     "z_top": 2.82,
+     "z_bot": -2.75,
+     "half_width": 2.79
+    },
+    {
+     "x": 40,
+     "z_top": 2.82,
+     "z_bot": -2.67,
+     "half_width": 2.75
+    },
+    {
+     "x": 41,
+     "z_top": 2.82,
+     "z_bot": -2.57,
+     "half_width": 2.7
+    },
+    {
+     "x": 42,
+     "z_top": 2.82,
+     "z_bot": -2.45,
+     "half_width": 2.64
+    },
+    {
+     "x": 43,
+     "z_top": 2.82,
+     "z_bot": -2.29,
+     "half_width": 2.57
+    },
+    {
+     "x": 44,
+     "z_top": 2.82,
+     "z_bot": -2.11,
+     "half_width": 2.48
+    },
+    {
+     "x": 45,
+     "z_top": 2.82,
+     "z_bot": -1.9,
+     "half_width": 2.37
+    },
+    {
+     "x": 46,
+     "z_top": 2.82,
+     "z_bot": -1.67,
+     "half_width": 2.25
+    },
+    {
+     "x": 47,
+     "z_top": 2.83,
+     "z_bot": -1.43,
+     "half_width": 2.12
+    },
+    {
+     "x": 48,
+     "z_top": 2.84,
+     "z_bot": -1.17,
+     "half_width": 1.98
+    },
+    {
+     "x": 49,
+     "z_top": 2.85,
+     "z_bot": -0.89,
+     "half_width": 1.83
+    },
+    {
+     "x": 50,
+     "z_top": 2.84,
+     "z_bot": -0.6,
+     "half_width": 1.68
+    },
+    {
+     "x": 51,
+     "z_top": 2.83,
+     "z_bot": -0.28,
+     "half_width": 1.53
+    },
+    {
+     "x": 52,
+     "z_top": 2.81,
+     "z_bot": 0.06,
+     "half_width": 1.37
+    },
+    {
+     "x": 53,
+     "z_top": 2.79,
+     "z_bot": 0.42,
+     "half_width": 1.21
+    },
+    {
+     "x": 54,
+     "z_top": 2.74,
+     "z_bot": 0.73,
+     "half_width": 1.04
+    },
+    {
+     "x": 55,
+     "z_top": 2.7,
+     "z_bot": 1.01,
+     "half_width": 0.87
+    },
+    {
+     "x": 56,
+     "z_top": 2.64,
+     "z_bot": 1.28,
+     "half_width": 0.7
+    },
+    {
+     "x": 56.5,
+     "z_top": 2.62,
+     "z_bot": 1.42,
+     "half_width": 0.62
+    },
+    {
+     "x": 57,
+     "z_top": 2.55,
+     "z_bot": 1.6,
+     "half_width": 0.53
+    },
+    {
+     "x": 57.3,
+     "z_top": 2.48,
+     "z_bot": 1.76,
+     "half_width": 0.48
+    }
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64, p601",
+   "conf": "drawing",
+   "tol": 0.07
+  },
+  "constant_section": {
+   "v": [
+    9.4,
+    36.7
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64/p601",
+   "conf": "drawing",
+   "note": "bottom starts to rise about 37.0; width starts to shrink about 37.7"
+  },
+  "tail_cone_end_x": {
+   "v": 57.51,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "apu_exhaust": {
+   "v": {
+    "x": 57.5,
+    "z": 2.0,
+    "diameter": 0.5
+   },
+   "src": "art outline end 57.4-57.6, z 1.9-2.5; diameter from voyager_rear_below.jpg",
+   "conf": "estimated"
+  },
+  "belly_fairing": {
+   "v": {
+    "x_start": 16.4,
+    "x_end": 37.7,
+    "z_bottom": -3.24,
+    "half_width_max": 3.15,
+    "bottom_flat_half_width": 2.1,
+    "corner_radius": 1.05,
+    "x_deepest": [
+     21.0,
+     30.0
+    ]
+   },
+   "src": "Airbus A330 AC Dec 01/26 p64, p75 BF1 (jacked 3.26)",
+   "conf": "drawing"
+  },
+  "windows": {
+   "v": {
+    "z_center": 0.88,
+    "height": 0.45,
+    "width": 0.27,
+    "x_first": 7.1,
+    "x_last": 44.5,
+    "pitch": 0.53
+   },
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "doors": {
+   "v": {
+    "D1": {
+     "x": 5.85,
+     "w": 1.07,
+     "h": 1.93,
+     "sill_z": -0.18
+    },
+    "D2": {
+     "x": 14.56,
+     "w": 1.07,
+     "h": 1.93,
+     "sill_z": -0.14
+    },
+    "D3": {
+     "x": 32.77,
+     "w": 0.81,
+     "h": 1.85,
+     "sill_z": -0.04
+    },
+    "D4": {
+     "x": 45.63,
+     "w": 1.07,
+     "h": 1.99,
+     "sill_z": 0.03
+    },
+    "cargo_fwd_right": {
+     "x": 9.53,
+     "w": 2.7,
+     "h": 1.7,
+     "sill_z": -2.36
+    },
+    "cargo_aft_right": {
+     "x": 38.98,
+     "w": 2.72,
+     "h": 1.68,
+     "sill_z": -2.26
+    },
+    "bulk_right": {
+     "x": 42.01,
+     "w": 0.95,
+     "h": 0.8,
+     "sill_z": -2.11
+    }
+   },
+   "src": "Airbus A330 AC Dec 01/26 p75,p118,p123-133; sill z = jacked height - 6.50",
+   "conf": "drawing",
+   "note": "sill width and height are clear openings; bulk h estimated"
+  },
+  "cockpit_windows": {
+   "v": {
+    "side_view": [
+     {
+      "n": "windshield",
+      "x": [
+       1.2,
+       2.0
+      ],
+      "z": [
+       0.73,
+       1.18
+      ]
+     },
+     {
+      "n": "side1",
+      "x": [
+       1.95,
+       2.53
+      ],
+      "z": [
+       0.64,
+       1.16
+      ]
+     },
+     {
+      "n": "side2",
+      "x": [
+       2.65,
+       3.22
+      ],
+      "z": [
+       0.64,
+       1.18
+      ]
+     }
+    ],
+    "plan": [
+     {
+      "n": "windshield",
+      "pts": [
+       [
+        1.365,
+        0.1
+       ],
+       [
+        1.846,
+        0.851
+       ],
+       [
+        2.132,
+        0.72
+       ],
+       [
+        1.77,
+        0.08
+       ]
+      ]
+     },
+     {
+      "n": "side1",
+      "pts": [
+       [
+        1.98,
+        0.99
+       ],
+       [
+        2.2,
+        0.845
+       ],
+       [
+        2.58,
+        1.02
+       ],
+       [
+        2.58,
+        1.27
+       ],
+       [
+        2.51,
+        1.29
+       ]
+      ]
+     },
+     {
+      "n": "side2",
+      "pts": [
+       [
+        2.71,
+        1.09
+       ],
+       [
+        3.1,
+        1.23
+       ],
+       [
+        3.275,
+        1.42
+       ],
+       [
+        3.275,
+        1.57
+       ],
+       [
+        2.72,
+        1.36
+       ]
+      ]
+     }
+    ]
+   },
+   "src": "Airbus A330 AC Dec 01/26 p64, p601; shapes p135",
+   "conf": "drawing"
+  }
+ },
+ "wing": {
+  "planform": {
+   "v": [
+    {
+     "y": 0,
+     "x_le": 17.98,
+     "x_te": 29.92,
+     "chord": 11.94,
+     "z_upper_front_sil": -0.71,
+     "z_lower_front_sil": -2.4,
+     "t_over_c_est": 0.15
+    },
+    {
+     "y": 2.82,
+     "x_le": 19.73,
+     "x_te": 30.23,
+     "chord": 10.5,
+     "z_upper_front_sil": -0.49,
+     "z_lower_front_sil": -2.05,
+     "t_over_c_est": 0.15
+    },
+    {
+     "y": 4.28,
+     "x_le": 20.64,
+     "x_te": 30.39,
+     "chord": 9.75,
+     "z_upper_front_sil": -0.38,
+     "z_lower_front_sil": -1.81,
+     "t_over_c_est": 0.148
+    },
+    {
+     "y": 6.5,
+     "x_le": 22.02,
+     "x_te": 30.63,
+     "chord": 8.61,
+     "z_upper_front_sil": -0.21,
+     "z_lower_front_sil": -1.25,
+     "t_over_c_est": 0.132
+    },
+    {
+     "y": 8.445,
+     "x_le": 23.22,
+     "x_te": 30.85,
+     "chord": 7.63,
+     "z_upper_front_sil": -0.06,
+     "z_lower_front_sil": -0.87,
+     "t_over_c_est": 0.12
+    },
+    {
+     "y": 9.37,
+     "x_le": 23.8,
+     "x_te": 31.13,
+     "chord": 7.33,
+     "z_upper_front_sil": 0.01,
+     "z_lower_front_sil": -0.71,
+     "t_over_c_est": 0.117
+    },
+    {
+     "y": 11.5,
+     "x_le": 25.12,
+     "x_te": 31.84,
+     "chord": 6.72,
+     "z_upper_front_sil": 0.18,
+     "z_lower_front_sil": -0.45,
+     "t_over_c_est": 0.112
+    },
+    {
+     "y": 13.94,
+     "x_le": 26.63,
+     "x_te": 32.66,
+     "chord": 6.03,
+     "z_upper_front_sil": 0.37,
+     "z_lower_front_sil": -0.18,
+     "t_over_c_est": 0.108
+    },
+    {
+     "y": 17.0,
+     "x_le": 28.53,
+     "x_te": 33.79,
+     "chord": 5.26,
+     "z_upper_front_sil": 0.61,
+     "z_lower_front_sil": 0.14,
+     "t_over_c_est": 0.105
+    },
+    {
+     "y": 19.6,
+     "x_le": 30.14,
+     "x_te": 34.75,
+     "chord": 4.61,
+     "z_upper_front_sil": 0.81,
+     "z_lower_front_sil": 0.4,
+     "t_over_c_est": 0.102
+    },
+    {
+     "y": 23.705,
+     "x_le": 32.69,
+     "x_te": 36.28,
+     "chord": 3.59,
+     "z_upper_front_sil": 1.13,
+     "z_lower_front_sil": 0.79,
+     "t_over_c_est": 0.1
+    },
+    {
+     "y": 26.5,
+     "x_le": 34.42,
+     "x_te": 37.42,
+     "chord": 3.0,
+     "z_upper_front_sil": 1.34,
+     "z_lower_front_sil": 1.04,
+     "t_over_c_est": 0.1
+    },
+    {
+     "y": 28.81,
+     "x_le": 35.86,
+     "x_te": 38.37,
+     "chord": 2.51,
+     "z_upper_front_sil": 1.52,
+     "z_lower_front_sil": 1.24,
+     "t_over_c_est": 0.1
+    }
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p601; x_le(y=0) and x_te(y=0) are extrapolated; z from p64 front view",
+   "conf": "drawing",
+   "note": "t_over_c is estimated; z_*_front_sil are the front-view silhouette edges"
+  },
+  "le_sweep_deg": {
+   "v": 31.8,
+   "src": "fit to p601",
+   "conf": "drawing"
+  },
+  "quarter_chord_sweep_deg": {
+   "v": 30.0,
+   "src": "published A330 data",
+   "conf": "published"
+  },
+  "te_kink_y": {
+   "v": 8.45,
+   "src": "Airbus A330 AC Dec 01/26 p601",
+   "conf": "drawing"
+  },
+  "mean_dihedral_deg": {
+   "v": 5.6,
+   "src": "mean of upper 4.4 and lower 6.7 silhouette slopes, p64 front view",
+   "conf": "drawing"
+  },
+  "root_le_x_at_fuselage_with_fairing": {
+   "v": 18.52,
+   "src": "Airbus A330 AC Dec 01/26 p601 (curved root fillet y 2.83 to 4.28)",
+   "conf": "drawing"
+  },
+  "root_chord_printed": {
+   "v": 10.56,
+   "src": "Airbus A330 AC Dec 01/26 p65",
+   "conf": "drawing"
+  },
+  "tip": {
+   "v": {
+    "x_le": 35.96,
+    "chord": 2.46,
+    "y": 28.8
+   },
+   "src": "Airbus A330 AC Dec 01/26 p65",
+   "conf": "drawing"
+  },
+  "incidence_deg": {
+   "v": 4.5,
+   "src": "not published; typical root setting, washout to about -1 at tip",
+   "conf": "estimated"
+  },
+  "winglet": {
+   "v": {
+    "base_y": 28.85,
+    "tip_y": 30.15,
+    "height": 1.5,
+    "base_z": 1.4,
+    "tip_z": 2.9,
+    "cant_from_vertical_deg": 41,
+    "base_chord": 2.03,
+    "tip_chord": 0.73,
+    "tip_x": [
+     38.31,
+     39.04
+    ],
+    "base_x": [
+     36.4,
+     38.43
+    ]
+   },
+   "src": "Airbus A330 AC Dec 01/26 p64, p601",
+   "conf": "drawing"
+  },
+  "ground_tip_z": {
+   "v": 1.05,
+   "src": "Airbus A330 AC Dec 01/26 p75 W2 jacked",
+   "conf": "drawing"
+  },
+  "ground_winglet_top_z": {
+   "v": 2.46,
+   "src": "Airbus A330 AC Dec 01/26 p75 W1 jacked",
+   "conf": "drawing"
+  },
+  "flight_tip_rise_vs_drawing": {
+   "v": 1.2,
+   "src": "camera fits: 1.07 and 1.44 m at y=30",
+   "conf": "measured-photo"
+  },
+  "flap_fairings": {
+   "v": [
+    {
+     "y": 7.46,
+     "x": [
+      26.3,
+      31.95
+     ],
+     "z_bottom": -1.43,
+     "width": 0.53
+    },
+    {
+     "y": 10.88,
+     "x": [
+      27.07,
+      33.0
+     ],
+     "z_bottom": -0.94,
+     "width": 0.53
+    },
+    {
+     "y": 14.21,
+     "x": [
+      28.37,
+      33.95
+     ],
+     "z_bottom": -0.68,
+     "width": 0.53
+    },
+    {
+     "y": 17.65,
+     "x": [
+      29.69,
+      35.28
+     ],
+     "z_bottom": -0.37,
+     "width": 0.53
+    }
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64, p65, p601",
+   "conf": "drawing",
+   "note": "4 per wing + the pod pylon fairing as a 5th; x start of the first one estimated; blunt cut tail, about 0.25 m high"
+  },
+  "control_spans": {
+   "v": {
+    "flap_inner": [
+     3.07,
+     9.22
+    ],
+    "flap_outer": [
+     9.22,
+     19.6
+    ],
+    "aileron_inner": [
+     19.75,
+     23.99
+    ],
+    "aileron_outer": [
+     23.99,
+     27.91
+    ],
+    "spoiler_inner": [
+     5.32,
+     7.89
+    ],
+    "spoilers_outer_joints": [
+     9.22,
+     11.25,
+     13.3,
+     15.35,
+     17.4,
+     19.6
+    ],
+    "slat_joints": [
+     3.7,
+     8.9,
+     9.5,
+     12.8,
+     16.15,
+     19.0,
+     22.6,
+     25.8,
+     28.7
+    ]
+   },
+   "src": "Airbus A330 AC Dec 01/26 p601",
+   "conf": "drawing"
+  },
+  "control_chords": {
+   "v": {
+    "flap_hinge_line": [
+     [
+      3.07,
+      29.38
+     ],
+     [
+      9.22,
+      30.07
+     ],
+     [
+      19.6,
+      33.88
+     ]
+    ],
+    "aileron_hinge_line": [
+     [
+      20.19,
+      33.75
+     ],
+     [
+      27.91,
+      37.44
+     ]
+    ],
+    "slat_rear_line": [
+     [
+      4.03,
+      21.49
+     ],
+     [
+      8.69,
+      24.28
+     ],
+     [
+      9.55,
+      24.8
+     ],
+     [
+      28.46,
+      36.12
+     ]
+    ],
+    "spoiler_front_line": [
+     [
+      9.22,
+      29.24
+     ],
+     [
+      19.6,
+      33.25
+     ]
+    ]
+   },
+   "src": "Airbus A330 AC Dec 01/26 p601 as [y, x]",
+   "conf": "drawing"
+  }
+ },
+ "fin": {
+  "root_le_x": {
+   "v": 47.09,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "root_z": {
+   "v": 2.82,
+   "src": "Airbus A330 AC Dec 01/26 p75",
+   "conf": "drawing"
+  },
+  "root_chord": {
+   "v": 8.58,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "height": {
+   "v": 8.8,
+   "src": "Airbus A330 AC Dec 01/26 p64 post mod 48979",
+   "conf": "drawing"
+  },
+  "tip_le_x": {
+   "v": 55.72,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "tip_chord": {
+   "v": 3.1,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "le_sweep_deg": {
+   "v": 44.4,
+   "src": "from the above",
+   "conf": "drawing"
+  },
+  "rudder_hinge": {
+   "v": [
+    [
+     52.97,
+     2.8
+    ],
+    [
+     57.66,
+     11.62
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64 as [x,z]",
+   "conf": "drawing"
+  },
+  "dorsal_fin": {
+   "v": [
+    [
+     45.3,
+     2.83
+    ],
+    [
+     46.0,
+     3.08
+    ],
+    [
+     47.54,
+     3.78
+    ],
+    [
+     48.83,
+     4.66
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "half_thickness_root": {
+   "v": 0.42,
+   "src": "Airbus A330 AC Dec 01/26 p64 front, z 3.3",
+   "conf": "drawing"
+  },
+  "half_thickness_tip": {
+   "v": 0.15,
+   "src": "Airbus A330 AC Dec 01/26 p64 front",
+   "conf": "drawing"
+  }
+ },
+ "tailplane": {
+  "span": {
+   "v": 19.4,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "le_x_at_centerline": {
+   "v": 49.92,
+   "src": "Airbus A330 AC Dec 01/26 p65 (56.36-6.44)",
+   "conf": "drawing"
+  },
+  "tip_le_x": {
+   "v": 56.36,
+   "src": "Airbus A330 AC Dec 01/26 p65",
+   "conf": "drawing"
+  },
+  "tip_te_x": {
+   "v": 58.37,
+   "src": "Airbus A330 AC Dec 01/26 p65",
+   "conf": "drawing"
+  },
+  "root_at_fuselage": {
+   "v": {
+    "y": 1.5,
+    "x_le": 51.07,
+    "x_te": 55.54
+   },
+   "src": "Airbus A330 AC Dec 01/26 p601",
+   "conf": "drawing"
+  },
+  "te_line": {
+   "v": [
+    [
+     0.74,
+     55.79
+    ],
+    [
+     9.71,
+     58.46
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p601 [y,x]",
+   "conf": "drawing"
+  },
+  "le_line": {
+   "v": [
+    [
+     1.519,
+     51.066
+    ],
+    [
+     8.548,
+     55.688
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p601 [y,x], tip rounded from y 8.55",
+   "conf": "drawing"
+  },
+  "le_sweep_deg": {
+   "v": 33.3,
+   "src": "Airbus A330 AC Dec 01/26 p601",
+   "conf": "drawing"
+  },
+  "dihedral_deg": {
+   "v": 5.6,
+   "src": "Airbus A330 AC Dec 01/26 p64 front (upper 4.6, lower 6.7)",
+   "conf": "drawing"
+  },
+  "z_root": {
+   "v": 1.75,
+   "src": "Airbus A330 AC Dec 01/26 p64 front, mid thickness at y 2.2",
+   "conf": "drawing"
+  },
+  "z_tip": {
+   "v": 2.5,
+   "src": "Airbus A330 AC Dec 01/26 p64 front",
+   "conf": "drawing",
+   "note": "table HT jacked gives 2.73"
+  },
+  "elevator_hinge": {
+   "v": [
+    [
+     1.197,
+     54.578
+    ],
+    [
+     8.773,
+     57.405
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p601 [y,x]",
+   "conf": "drawing"
+  }
+ },
+ "engine": {
+  "type": "Trent 772B",
+  "y": {
+   "v": 9.37,
+   "src": "Airbus A330 AC Dec 01/26 p64 (18.74 / 2)",
+   "conf": "drawing"
+  },
+  "intake_top_lip_x": {
+   "v": 18.08,
+   "src": "Airbus A330 AC Dec 01/26 p65, p210",
+   "conf": "drawing"
+  },
+  "length": {
+   "v": 7.32,
+   "src": "Airbus A330 AC Dec 01/26 p210",
+   "conf": "drawing"
+  },
+  "exit_x": {
+   "v": 25.4,
+   "src": "18.08 + 7.32",
+   "conf": "drawing"
+  },
+  "axis_z": {
+   "v": -2.62,
+   "src": "Airbus A330 AC Dec 01/26 p75 N1(RR) jacked 2.21 -> bottom -4.29, minus 1.67 lower depth",
+   "conf": "drawing",
+   "tol": 0.06
+  },
+  "height_max": {
+   "v": 3.2,
+   "src": "Airbus A330 AC Dec 01/26 p210",
+   "conf": "drawing"
+  },
+  "width_AA": {
+   "v": 3.05,
+   "src": "Airbus A330 AC Dec 01/26 p210 x=1.37",
+   "conf": "drawing"
+  },
+  "width_BB": {
+   "v": 3.08,
+   "src": "Airbus A330 AC Dec 01/26 p210 x=3.07",
+   "conf": "drawing"
+  },
+  "width_CC": {
+   "v": 2.49,
+   "src": "Airbus A330 AC Dec 01/26 p210 x=5.60",
+   "conf": "drawing"
+  },
+  "exit_diameter": {
+   "v": 1.89,
+   "src": "Airbus A330 AC Dec 01/26 p210",
+   "conf": "drawing"
+  },
+  "intake_throat_diameter": {
+   "v": 2.26,
+   "src": "Airbus A330 AC Dec 01/26 p210",
+   "conf": "drawing"
+  },
+  "lip_scarf_deg": {
+   "v": 4.5,
+   "src": "atan(0.19 / 2.4), top lip leads",
+   "conf": "drawing"
+  },
+  "fan_diameter": {
+   "v": 2.56,
+   "src": "Airbus A330 AC Dec 01/26 p209 view B",
+   "conf": "drawing",
+   "note": "Trent 700 fan is quoted as 2.47 m (97.4 in)"
+  },
+  "side_profile": {
+   "v": [
+    {
+     "x": 0.05,
+     "z_top": 1.184,
+     "z_bot": null
+    },
+    {
+     "x": 0.1,
+     "z_top": 1.23,
+     "z_bot": null
+    },
+    {
+     "x": 0.2,
+     "z_top": 1.275,
+     "z_bot": -1.317
+    },
+    {
+     "x": 0.3,
+     "z_top": 1.309,
+     "z_bot": -1.486
+    },
+    {
+     "x": 0.5,
+     "z_top": 1.367,
+     "z_bot": -1.544
+    },
+    {
+     "x": 0.8,
+     "z_top": 1.43,
+     "z_bot": -1.592
+    },
+    {
+     "x": 1.1,
+     "z_top": 1.463,
+     "z_bot": -1.619
+    },
+    {
+     "x": 1.37,
+     "z_top": 1.478,
+     "z_bot": -1.628
+    },
+    {
+     "x": 1.8,
+     "z_top": 1.501,
+     "z_bot": -1.637
+    },
+    {
+     "x": 2.3,
+     "z_top": 1.514,
+     "z_bot": -1.635
+    },
+    {
+     "x": 2.7,
+     "z_top": 1.515,
+     "z_bot": -1.623
+    },
+    {
+     "x": 3.07,
+     "z_top": 1.508,
+     "z_bot": -1.605
+    },
+    {
+     "x": 3.6,
+     "z_top": 1.483,
+     "z_bot": -1.564
+    },
+    {
+     "x": 4.2,
+     "z_top": 1.435,
+     "z_bot": -1.499
+    },
+    {
+     "x": 4.8,
+     "z_top": 1.369,
+     "z_bot": -1.41
+    },
+    {
+     "x": 5.2,
+     "z_top": 1.324,
+     "z_bot": -1.34
+    },
+    {
+     "x": 5.6,
+     "z_top": 1.271,
+     "z_bot": -1.271
+    },
+    {
+     "x": 6.2,
+     "z_top": 1.165,
+     "z_bot": -1.167
+    },
+    {
+     "x": 6.8,
+     "z_top": 1.058,
+     "z_bot": -1.033
+    },
+    {
+     "x": 7.3,
+     "z_top": 0.969,
+     "z_bot": -0.901
+    }
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p210, x aft of top lip, z about nacelle axis WL100",
+   "conf": "drawing"
+  },
+  "section_AA": {
+   "v": [
+    [
+     1.52,
+     0
+    ],
+    [
+     1.4,
+     0.593
+    ],
+    [
+     1.2,
+     0.935
+    ],
+    [
+     0.9,
+     1.227
+    ],
+    [
+     0.6,
+     1.399
+    ],
+    [
+     0.3,
+     1.494
+    ],
+    [
+     0,
+     1.524
+    ],
+    [
+     -0.3,
+     1.492
+    ],
+    [
+     -0.6,
+     1.458
+    ],
+    [
+     -0.9,
+     1.372
+    ],
+    [
+     -1.1,
+     1.259
+    ],
+    [
+     -1.2,
+     1.18
+    ],
+    [
+     -1.619,
+     0.3
+    ],
+    [
+     -1.619,
+     0
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p210 [z,half_width]",
+   "conf": "drawing"
+  },
+  "section_BB": {
+   "v": [
+    [
+     1.54,
+     0
+    ],
+    [
+     1.4,
+     0.642
+    ],
+    [
+     1.2,
+     0.965
+    ],
+    [
+     0.9,
+     1.249
+    ],
+    [
+     0.6,
+     1.418
+    ],
+    [
+     0.3,
+     1.511
+    ],
+    [
+     0,
+     1.54
+    ],
+    [
+     -0.3,
+     1.51
+    ],
+    [
+     -0.6,
+     1.445
+    ],
+    [
+     -0.9,
+     1.372
+    ],
+    [
+     -1.1,
+     1.286
+    ],
+    [
+     -1.2,
+     1.225
+    ],
+    [
+     -1.6,
+     0.6
+    ],
+    [
+     -1.724,
+     0
+    ]
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p210 [z,half_width]",
+   "conf": "drawing"
+  },
+  "pylon_plan": {
+   "v": {
+    "x": [
+     19.62,
+     24.0
+    ],
+    "half_width": 0.21
+   },
+   "src": "Airbus A330 AC Dec 01/26 p601",
+   "conf": "drawing"
+  },
+  "ground_clearance": {
+   "v": [
+    0.67,
+    0.87
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p75",
+   "conf": "drawing"
+  },
+  "panel_joints": {
+   "v": [
+    1.37,
+    3.07,
+    5.6
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p210",
+   "conf": "drawing"
+  },
+  "spinner": {
+   "v": "Trent: black cone with one white/yellow spiral",
+   "src": "engine_trent700_intake.jpg",
+   "conf": "measured-photo"
+  }
+ },
+ "nose_gear": {
+  "x": {
+   "v": 6.67,
+   "src": "Airbus A330 AC Dec 01/26 p64,p151",
+   "conf": "drawing"
+  },
+  "wheel_spacing": {
+   "v": 0.71,
+   "src": "Airbus A330 AC Dec 01/26 p548",
+   "conf": "drawing"
+  },
+  "tire": {
+   "v": "1050x395R16 (OD 1.05, width 0.395)",
+   "src": "Airbus A330 AC Dec 01/26 p548",
+   "conf": "drawing"
+  },
+  "retracts": {
+   "v": "forward",
+   "src": "Airbus A330 AC Dec 01/26 p159 + photos",
+   "conf": "drawing"
+  },
+  "doors": "two long forward doors (closed again when gear is down), two small aft doors that stay open beside the leg, fixed fairing carrying the number plate"
+ },
+ "main_gear": {
+  "x": {
+   "v": 28.85,
+   "src": "Airbus A330 AC Dec 01/26 p64",
+   "conf": "drawing"
+  },
+  "y": {
+   "v": 5.342,
+   "src": "Airbus A330 AC Dec 01/26 p548 track 10.684",
+   "conf": "drawing"
+  },
+  "axle_spacing": {
+   "v": 1.981,
+   "src": "Airbus A330 AC Dec 01/26 p548",
+   "conf": "drawing"
+  },
+  "wheel_spacing": {
+   "v": 1.397,
+   "src": "Airbus A330 AC Dec 01/26 p548",
+   "conf": "drawing"
+  },
+  "tire": {
+   "v": "1400x530R23 (OD 1.40, width 0.53)",
+   "src": "Airbus A330 AC Dec 01/26 p548",
+   "conf": "drawing"
+  },
+  "retracts": {
+   "v": "inboard",
+   "src": "Airbus A330 AC Dec 01/26 p136,p156",
+   "conf": "drawing"
+  },
+  "door_bay_x": {
+   "v": [
+    26.79,
+    30.75
+   ],
+   "src": "Airbus A330 AC Dec 01/26 p136",
+   "conf": "drawing"
+  },
+  "main_door_hinge": {
+   "v": {
+    "y": 1.1,
+    "open_angle_deg": 81,
+    "reach_radius": 2.34
+   },
+   "src": "Airbus A330 AC Dec 01/26 p136",
+   "conf": "drawing"
+  },
+  "extended_hanging": {
+   "v": {
+    "fwd_axle": [
+     28.15,
+     -4.05
+    ],
+    "aft_axle": [
+     29.34,
+     -5.63
+    ],
+    "note": "[x,z]; aft wheels hang LOW; z from 6.53-0.20-0.70 and the 1.981 beam"
+   },
+   "src": "Airbus A330 AC Dec 01/26 p151",
+   "conf": "drawing"
+  }
+ },
+ "pod": {
+  "y": {
+   "v": 19.6,
+   "src": "two camera fits + A340-200 outboard engine station, see REFERENCE.md section 6",
+   "conf": "measured-photo",
+   "tol": 0.15,
+   "fraction_semispan": 0.65
+  },
+  "x_nose_spinner": {
+   "v": 28.7,
+   "src": "camera fits 28.67 / 28.72",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "x_tail": {
+   "v": 34.8,
+   "src": "camera fits 34.74 / 34.81",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "length": {
+   "v": 6.1,
+   "src": "camera fits",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "diameter": {
+   "v": 0.8,
+   "src": "camera fits 0.80 / 0.83",
+   "conf": "measured-photo",
+   "tol": 0.05
+  },
+  "axis_z_nose": {
+   "v": -0.89,
+   "src": "fit in flight pose -0.43/-0.28 minus wing bend 0.46/0.61, i.e. on the wing as drawn in the front view",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "axis_z_tail": {
+   "v": -0.6,
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "pitch_deg_nose_down": {
+   "v": 2.8,
+   "src": "camera fits 1.9 / 3.5",
+   "conf": "measured-photo"
+  },
+  "wing_le_x_at_pod": {
+   "v": 30.14,
+   "src": "planform",
+   "conf": "drawing"
+  },
+  "wing_te_x_at_pod": {
+   "v": 34.75,
+   "src": "planform",
+   "conf": "drawing"
+  },
+  "tail_behind_wing_te": {
+   "v": 0.05,
+   "src": "34.8 - 34.75",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "stations_from_nose": {
+   "v": {
+    "spinner": [
+     0,
+     0.15
+    ],
+    "full_diameter_from": 1.2,
+    "ring_joints": [
+     1.25,
+     2.1,
+     3.0
+    ],
+    "scoop": [
+     3.1,
+     3.7
+    ],
+    "drogue_tunnel_open": [
+     4.6,
+     5.8
+    ],
+    "light_windows": [
+     5.1,
+     5.5
+    ],
+    "tail_cap": [
+     6.0,
+     6.1
+    ],
+    "tail_cap_diameter": 0.27
+   },
+   "src": "voyager_underside_pods_trent.jpg",
+   "conf": "measured-photo"
+  },
+  "rat": {
+   "v": {
+    "blades": 2,
+    "diameter": 0.6
+   },
+   "src": "same photo",
+   "conf": "measured-photo"
+  },
+  "pylon": {
+   "v": {
+    "x_le_at_wing": 30.5,
+    "x_le_at_pod": 29.9,
+    "x_tail_fairing_end": 35.1,
+    "thickness": 0.3,
+    "note": "fairing runs along the wing lower surface to 0.35 m behind the TE and is cut blunt like a flap fairing"
+   },
+   "src": "camera fits",
+   "conf": "measured-photo"
+  },
+  "hose_exit": {
+   "v": {
+    "x": 34.4,
+    "y": 19.6,
+    "z": -0.95
+   },
+   "src": "camera fit -0.51 minus 0.46 wing bend; lower edge of tunnel",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "pod_side": "same y as pylon, not offset"
+ },
+ "hose": {
+  "trail_max": {
+   "v": 27.4,
+   "src": "Cobham data sheet 90 ft",
+   "conf": "published"
+  },
+  "drogue_from_exit_aft": {
+   "v": 25.5,
+   "src": "camera fit, both hoses, no receiver",
+   "conf": "measured-photo",
+   "tol": 1
+  },
+  "drogue_from_exit_down": {
+   "v": [
+    3.5,
+    6.1
+   ],
+   "src": "3.5 camera fit (KC-30A fly-past), 6.1 scaled from voyager_hose_superhornet_side.jpg (contact, uncorrected perspective)",
+   "conf": "measured-photo"
+  },
+  "drogue_diameter": {
+   "v": 0.73,
+   "src": "camera fit scale, 15 px / 21 px per m",
+   "conf": "measured-photo",
+   "tol": 0.07
+  },
+  "drogue_length": {
+   "v": 0.4,
+   "src": "ratio in drogue_hornet_contact.jpg",
+   "conf": "measured-photo"
+  },
+  "coupling_diameter": {
+   "v": 0.22,
+   "src": "ratio",
+   "conf": "measured-photo"
+  },
+  "hose_diameter": {
+   "v": 0.075,
+   "src": "ratio",
+   "conf": "measured-photo",
+   "tol": 0.015
+  },
+  "spring_guard_length": {
+   "v": 1.05,
+   "src": "ratio",
+   "conf": "measured-photo"
+  },
+  "speed_kt": {
+   "v": [
+    185,
+    350
+   ],
+   "src": "Cobham data sheet",
+   "conf": "published"
+  }
+ },
+ "boom": {
+  "fairing_start": {
+   "v": {
+    "x": 43.5,
+    "z": -2.25
+   },
+   "src": "front of the hinge housing on the keel: 43.5 / 43.8 / 43.5 in three photos",
+   "conf": "measured-photo",
+   "tol": 0.3
+  },
+  "hinge": {
+   "v": {
+    "x": 46.43,
+    "z": -1.94
+   },
+   "src": "joint fit of shell edges in 6 camera-fitted photos (boom_stowed_takeoff_right, boom_stowed_ground_right, boom_stowed_rear_below, boom_stowed_side_below, boom_lowered_rear_primer, kc30_underside_hoses_boom); height set by the gap to the skin",
+   "conf": "measured-photo",
+   "tol": 0.15
+  },
+  "tail_end": {
+   "v": {
+    "x": 57.74,
+    "z": 1.27
+   },
+   "src": "center of the open aft mouth, stowed (57.5 to 58.0 in six photos)",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "stowed_angle_deg": {
+   "v": 15.4,
+   "src": "joint fit of shell edges in 6 camera-fitted photos (boom_stowed_takeoff_right, boom_stowed_ground_right, boom_stowed_rear_below, boom_stowed_side_below, boom_lowered_rear_primer, kc30_underside_hoses_boom)",
+   "conf": "measured-photo",
+   "tol": 0.7
+  },
+  "shell_length": {
+   "v": 11.76,
+   "src": "pivot to aft mouth, 11.5 to 12.1 in six photos",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "shell_diameter": {
+   "v": 0.35,
+   "src": "WIDTH of the slim part; the section is not round, see shell_stations",
+   "conf": "measured-photo",
+   "tol": 0.05
+  },
+  "extended_length": {
+   "v": 17.8,
+   "src": "Flight International on the EADS boom; 17.4 measured pivot to nozzle on boom_lowered_rear",
+   "conf": "published"
+  },
+  "shell_stations": {
+   "v": [
+    {
+     "s": -0.25,
+     "top": 0.34,
+     "bot": -0.28,
+     "half_width": 0.4
+    },
+    {
+     "s": 0,
+     "top": 0.4,
+     "bot": -0.3,
+     "half_width": 0.45
+    },
+    {
+     "s": 0.7,
+     "top": 0.39,
+     "bot": -0.31,
+     "half_width": 0.44
+    },
+    {
+     "s": 1.15,
+     "top": 0.34,
+     "bot": -0.29,
+     "half_width": 0.36
+    },
+    {
+     "s": 1.7,
+     "top": 0.26,
+     "bot": -0.275,
+     "half_width": 0.22
+    },
+    {
+     "s": 3.2,
+     "top": 0.26,
+     "bot": -0.29,
+     "half_width": 0.18
+    },
+    {
+     "s": 5.0,
+     "top": 0.31,
+     "bot": -0.32,
+     "half_width": 0.175
+    },
+    {
+     "s": 7.0,
+     "top": 0.37,
+     "bot": -0.35,
+     "half_width": 0.175
+    },
+    {
+     "s": 8.9,
+     "top": 0.44,
+     "bot": -0.37,
+     "half_width": 0.18
+    },
+    {
+     "s": 9.8,
+     "top": 0.44,
+     "bot": -0.41,
+     "half_width": 0.25
+    },
+    {
+     "s": 10.5,
+     "top": 0.42,
+     "bot": -0.46,
+     "half_width": 0.36
+    },
+    {
+     "s": 10.95,
+     "top": 0.42,
+     "bot": -0.46,
+     "half_width": 0.38
+    },
+    {
+     "s": 11.35,
+     "top": 0.4,
+     "bot": -0.35,
+     "half_width": 0.36
+    },
+    {
+     "s": 11.57,
+     "top": 0.37,
+     "bot": -0.23,
+     "half_width": 0.31
+    },
+    {
+     "s": 11.76,
+     "top": 0.33,
+     "bot": -0.14,
+     "half_width": 0.26
+    }
+   ],
+   "src": "joint fit of shell edges in 6 camera-fitted photos (boom_stowed_takeoff_right, boom_stowed_ground_right, boom_stowed_rear_below, boom_stowed_side_below, boom_lowered_rear_primer, kc30_underside_hoses_boom); widths from three operator-camera pictures scaled on the ruddervator tip distance",
+   "conf": "measured-photo",
+   "tol": 0.06,
+   "note": "s = m aft of the pivot along the boom axis, top / bot = m above / below the axis, square to it. Rounded box, taller than wide"
+  },
+  "section": "rounded box: flat narrow top strip, near-flat sides, flat belly with a shallow keel plate from s 3.3 to 9.4",
+  "standoff": {
+   "v": [
+    {
+     "x": 47.8,
+     "gap": 0.05
+    },
+    {
+     "x": 49.8,
+     "gap": 0.09
+    },
+    {
+     "x": 50.7,
+     "gap": 0.08
+    },
+    {
+     "x": 52.1,
+     "gap": 0.13
+    },
+    {
+     "x": 52.9,
+     "gap": 0.13
+    },
+    {
+     "x": 54.4,
+     "gap": 0.23
+    },
+    {
+     "x": 55.7,
+     "gap": 0.26
+    }
+   ],
+   "src": "clear gap between tail cone and boom crown in the true side view boom_stowed_side_left_far.jpg",
+   "conf": "measured-photo",
+   "tol": 0.05
+  },
+  "housing": {
+   "v": {
+    "x": [
+     43.5,
+     46.8
+    ],
+    "half_width": 0.47,
+    "z_bottom": -2.33,
+    "seam_top_x": 46.75,
+    "seam_bottom_x": 46.25
+   },
+   "src": "boom_stowed_rear_below, _takeoff_right, _ground_right; width kc30_underside",
+   "conf": "measured-photo",
+   "tol": 0.15
+  },
+  "ruddervators": {
+   "v": {
+    "count": 2,
+    "s_root": 10.62,
+    "t_root": -0.21,
+    "half_angle_from_vertical_deg": 47,
+    "sweep_deg": 4,
+    "chord": 0.78,
+    "r_in": 0.36,
+    "r_out": 2.1,
+    "tip_to_tip": 3.2,
+    "x": [
+     56.0,
+     56.9
+    ],
+    "span": 1.75,
+    "shape": "straight rectangular blades, near-black, V up and outboard, dark collar plate at the root"
+   },
+   "src": "fit of blade corners in 6 photos (tip to tip 3.1 to 3.35)",
+   "conf": "measured-photo",
+   "tol": 0.15
+  },
+  "latch": {
+   "v": {
+    "x": [
+     50.7,
+     51.7,
+     52.4,
+     54.3
+    ]
+   },
+   "src": "small pegs and one block bridging the gap, boom_stowed_side_left_far",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "colors": "shell and housing aircraft gray; ruddervators near-black (RSAF: white roundel and unit on them); inner tube (hidden when stowed, only its end shows in the mouth) from the mouth aft: yellow, green with yellow chevrons, yellow, orange-red chevrons, orange-red, white; nozzle bare metal"
+ },
+ "mrtt_details": {
+  "pilot_director_lights": {
+   "v": {
+    "x": [
+     8.6,
+     15.25
+    ],
+    "y": [
+     0.9,
+     -0.9
+    ],
+    "z": -2.67,
+    "width": 0.3
+   },
+   "src": "camera fit on fuselage circle",
+   "conf": "measured-photo",
+   "note": "two long dark strips under the forward belly"
+  },
+  "camera_box": {
+   "v": {
+    "x": 36.9,
+    "y": 0,
+    "z": -2.82
+   },
+   "src": "camera fit",
+   "conf": "measured-photo"
+  },
+  "aft_blisters": {
+   "v": [
+    {
+     "x": 43.4,
+     "y": 2.1,
+     "z": -1.9
+    },
+    {
+     "x": 46.6,
+     "y": 2.45,
+     "z": -1.4
+    }
+   ],
+   "src": "camera fit; both sides",
+   "conf": "measured-photo"
+  },
+  "cheek_blisters": {
+   "v": {
+    "x": 4.2,
+    "z": 0.2
+   },
+   "src": "voyager_nose_gear_pod.jpg, voyager_side_left_fru.jpg",
+   "conf": "estimated"
+  }
+ },
+ "markings_330003": {
+  "note": "z above FDL at that station; from rcaf_330003_side_left.jpg scaled on doors 1 and 4 (30.49 px/m, door 2 checks to 0.02 m)",
+  "nose_number": {
+   "v": {
+    "text": "003",
+    "x": [
+     2.14,
+     3.26
+    ],
+    "z": -0.6,
+    "height": 0.46
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "rcaf": {
+   "v": {
+    "text": "RCAF",
+    "x": [
+     7.75,
+     9.72
+    ],
+    "z": -0.95,
+    "height": 0.5
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "roundel": {
+   "v": {
+    "x": 10.28,
+    "z": -0.92,
+    "diameter": 1.2
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "arc": {
+   "v": {
+    "text": "ARC",
+    "x": [
+     11.03,
+     12.44
+    ],
+    "z": -0.95,
+    "height": 0.5
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "canada": {
+   "v": {
+    "text": "Canada (wordmark, small flag over last a)",
+    "x": [
+     21.4,
+     26.3
+    ],
+    "z": 1.7,
+    "cap_height": 0.95
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "fin_flag": {
+   "v": {
+    "x": [
+     52.4,
+     54.1
+    ],
+    "z": 6.9,
+    "height": 0.82
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "fin_serial": {
+   "v": {
+    "text": "330003",
+    "x": [
+     52.6,
+     53.8
+    ],
+    "z": 6.3,
+    "height": 0.23
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  },
+  "crest": {
+   "v": {
+    "x": 7.15,
+    "z": 1.5,
+    "height": 0.45
+   },
+   "src": "photo",
+   "conf": "measured-photo"
+  }
+ },
+ "markings_raaf_a39_002": {
+  "v": {
+   "note": "A39-002, stations as in markings_330003; z above FDL; left side unless said. Fuselage heights corrected by +0.08 m (the window row reads 0.10 low in the fit)",
+   "src": "kc30_side_boom_deployed.jpg (camera fit, 3.2 px rms = about 0.15 m)",
+   "roundel": {
+    "x": 9.88,
+    "z": -1.3,
+    "diameter": 1.45,
+    "ring_inner_ratio": 0.665,
+    "sides": "both, kangaroo faces the nose",
+    "src": "kc30_side_boom_deployed.jpg, raaf_a39_002_nose_right.jpg (on the forward cargo door)"
+   },
+   "title": {
+    "text": "ROYAL AUSTRALIAN AIR FORCE, slanted",
+    "x": [
+     19.4,
+     28.24
+    ],
+    "z": 1.62,
+    "height_on_skin": 0.45,
+    "sides": "both (left measured; right seen on A39-005)"
+   },
+   "flag": {
+    "x": [
+     6.71,
+     7.35
+    ],
+    "z": 1.54,
+    "height_on_skin": 0.34,
+    "sides": "left only"
+   },
+   "fin_emblem": {
+    "what": "heron through a compass ring, 33 Squadron",
+    "ring_center": [
+     53.59,
+     7.6
+    ],
+    "ring_radius": 0.65,
+    "x": [
+     52.7,
+     54.5
+    ],
+    "z": [
+     6.7,
+     8.52
+    ],
+    "sides": "both, beak to the nose"
+   },
+   "fin_serial": {
+    "text": "A39-002",
+    "x": [
+     50.69,
+     51.73
+    ],
+    "z": [
+     3.48,
+     3.68
+    ],
+    "sides": "both",
+    "painted_at": [
+     50.44,
+     51.48
+    ]
+   },
+   "fin_strip": {
+    "ends": [
+     [
+      54.28,
+      6.37
+     ],
+     [
+      55.28,
+      7.98
+     ]
+    ],
+    "width": 0.2,
+    "what": "two rows of two, dark ahead, yellow aft"
+   },
+   "formation_strips_front": {
+    "x": [
+     [
+      7.55,
+      8.48
+     ],
+     [
+      8.64,
+      9.57
+     ],
+     [
+      9.71,
+      10.65
+     ]
+    ],
+    "z_dark": 0.29,
+    "z_yellow": 0.15,
+    "height": 0.085,
+    "sides": "both"
+   },
+   "formation_strips_aft": {
+    "x": [
+     41.25,
+     44.02
+    ],
+    "z_dark": 0.35,
+    "z_yellow": 0.21,
+    "rise_per_m": 0.022,
+    "sides": "both"
+   },
+   "winglet_strips": {
+    "x": [
+     37.62,
+     38.07
+    ],
+    "z_model_yellow": 2.76,
+    "z_model_dark": 2.6,
+    "face": "outboard"
+   },
+   "keel_line": {
+    "x": [
+     11.3,
+     42.9
+    ],
+    "width": 0.42,
+    "core": 0.2,
+    "colors": "black, amber, black",
+    "gaps": [
+     [
+      14.5,
+      15.0
+     ]
+    ],
+    "src": "kc30_underside_hoses_boom.jpg (stations, looks orange-red there), raaf_a39_002_keel_stripe.jpg (color amber)"
+   },
+   "pod_and_wing_stripes": {
+    "colors": "black, cream, black",
+    "src": "pod_905e_rear_below_close.jpg (is A39-002), raaf_a39_002_right_rear.jpg"
+   },
+   "wing_roundels": {
+    "lower": {
+     "x": 35.0,
+     "y": 25.3,
+     "diameter": 1.0
+    },
+    "upper": {
+     "x": 35.1,
+     "y": 25.0,
+     "diameter": 1.0
+    },
+    "src": "kc30_underside_hoses_boom.jpg (camera fit), kc30_overhead_planform.jpg (scaled, +/-0.5 m)"
+   },
+   "window_plugs": {
+    "left": [
+     7.21,
+     31.6,
+     43.9,
+     44.43
+    ],
+    "right": [
+     7.21,
+     7.74,
+     8.27,
+     31.6,
+     43.9,
+     44.43
+    ]
+   },
+   "windows_behind_door_3": [
+    33.81,
+    34.34,
+    34.87,
+    35.4,
+    35.93
+   ],
+   "nose_gear_door": "002, NO TOW",
+   "colors": {
+    "body": [
+     154,
+     158,
+     157
+    ],
+    "markings": [
+     103,
+     111,
+     114
+    ],
+    "conf": "estimated: body against a C-17 in the same picture (kc30_overhead_planform.jpg), taken as FS 36173 gray, gives sRGB 151 to 179; markings by linear ratio 0.47 to 0.56 of the body"
+   }
+  },
+  "src": "RAAF photos, see each entry",
+  "conf": "measured-photo"
+ },
+ "colors": {
+  "note": "sRGB starting points judged from photos in sun and shade; NOT a paint standard",
+  "body": {
+   "v": [
+    140,
+    143,
+    143
+   ],
+   "src": "330003 Malta 171/173/171 lit, 102/102/95 shade",
+   "conf": "estimated"
+  },
+  "markings": {
+   "v": [
+    88,
+    92,
+    92
+   ],
+   "src": "330003 roundel 117/119/113 lit",
+   "conf": "estimated"
+  },
+  "fin": "same gray as body in shade, reads lighter in sun"
+ }
+}

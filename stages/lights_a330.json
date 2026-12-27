@@ -1,0 +1,131 @@
+[
+ {
+  "name": "a330_fl_red",
+  "pos": [
+   -7.593,
+   28.4759,
+   2.4049
+  ],
+  "color": "red",
+  "yaw": 55,
+  "size": 0.55,
+  "cone": [
+   45,
+   62
+  ],
+  "luminance": 50,
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_green",
+  "pos": [
+   -7.593,
+   -28.4759,
+   2.4049
+  ],
+  "color": "green",
+  "yaw": -55,
+  "size": 0.55,
+  "cone": [
+   45,
+   62
+  ],
+  "luminance": 50,
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_rear_l",
+  "pos": [
+   -10.4083,
+   28.7407,
+   2.4685
+  ],
+  "color": "white",
+  "size": 0.68,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "luminance": 50,
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_rear_r",
+  "pos": [
+   -10.4083,
+   -28.7407,
+   2.4685
+  ],
+  "color": "white",
+  "size": 0.68,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "luminance": 50,
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_white",
+  "pos": [
+   -29.3804,
+   0.0,
+   1.7276
+  ],
+  "color": "white",
+  "size": 0.68,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "luminance": 50,
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_strobe_tail",
+  "pos": [
+   -29.109,
+   0.0,
+   2.5755
+  ],
+  "color": "white",
+  "size": 1.26,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_beacon_belly",
+  "pos": [
+   3.0,
+   0.0,
+   -3.29
+  ],
+  "color": "red",
+  "size": 1.12,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ },
+ {
+  "name": "a330_fl_beacon_top",
+  "pos": [
+   4.0,
+   0.0,
+   2.8699
+  ],
+  "color": "red",
+  "size": 1.12,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ }
+]

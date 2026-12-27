@@ -1,0 +1,7 @@
+model={
+	lods={
+		{"v224_a330mrtt_boom.edm",300.000000};
+		{"v224_a330mrtt_boom_lod1.edm",1000.000000};
+		{"v224_a330mrtt_boom_lod2.edm",1000000.000000};
+	};
+}

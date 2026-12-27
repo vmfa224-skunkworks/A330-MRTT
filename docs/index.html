@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- VMFA-224 Skunkworks, coffeeware: see LICENSE -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>A330 MRTT for DCS World</title>
+<meta name="description" content="A free, open source AI tanker for DCS World, with wing pod hoses or a boom.">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: dark; --bg: #11161c; --panel: #1a2129; --line: #2d3742; --text: #dde4ea; --soft: #a3b0bc; --link: #8ec5f5; --go: #e8792f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main, header, footer { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.02em; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 52px 0 12px; }
+h3 { font-size: 1.05rem; margin: 26px 0 6px; }
+p { margin: 0 0 14px; max-width: 70ch; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+img { display: block; width: 100%; height: auto; border-radius: 8px; }
+code { font: 0.9em ui-monospace, Consolas, Menlo, monospace; background: #232c36; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+ul, ol { margin: 0 0 14px; padding-left: 1.3em; max-width: 70ch; }
+li { margin: 6px 0; }
+.lead { font-size: 1.15rem; color: var(--soft); margin-bottom: 24px; }
+header img { aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 50%; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 26px 0 0; }
+.button { display: inline-block; background: var(--go); color: #16100b; font-weight: 700; font-size: 1.2rem; padding: 14px 28px; border-radius: 8px; text-decoration: none; }
+.button:hover { background: #f59050; }
+.get span { color: var(--soft); }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 18px; }
+.gallery figure:last-child { grid-column: 1 / -1; }
+figure { margin: 0; }
+figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 6px; }
+.rule { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 18px 0; max-width: none; }
+footer { margin-top: 60px; padding-top: 22px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem; }
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  header { padding-top: 26px; }
+  .gallery { grid-template-columns: 1fr; }
+  .button { width: 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>A330 MRTT</h1>
+<p class="lead">An AI-controlled tanker for DCS World, with two wing pod hoses or with a boom. Free and open source, coffeeware.</p>
+<img src="img/header.jpg" width="1920" height="960" alt="A330 MRTT in RAAF colors refueling two F/A-18C from both wing pods">
+<div class="get">
+<a class="button" href="https://github.com/vmfa224-skunkworks/A330-MRTT/releases/latest">Download the latest release</a>
+<span>Open Mod Manager package. Manual installation is also supported.</span>
+</div>
+</header>
+<main>
+
+<h2>Overview</h2>
+<p>The Airbus A330 MRTT comes in two types: one refuels receivers with a probe from two wing pod hoses, the other refuels receivers with a receptacle from a centerline boom. The aircraft is AI-controlled only.</p>
+<ul>
+<li>Two wing pods with hoses that extend, follow the receiver and are reeled in again, and with signal lamps</li>
+<li>Boom that lowers, extends and follows the receiver, with working pilot director lights</li>
+<li>Turning engine fans and pod turbines</li>
+<li>Navigation lights and beacons, and lamps that light the fin at night</li>
+<li>Two lower levels of detail</li>
+<li>Two liveries on both types: RAAF KC-30A A39-002 and RCAF CC-330 Husky 330003</li>
+<li>A <a href="https://github.com/vmfa224-skunkworks/A330-MRTT/releases/download/v1.0.0/V224_A330_MRTT_paintkit_v1.0.0.zip">paint kit</a> for making your own</li>
+</ul>
+
+<h2 id="video">Video</h2>
+<figure><video controls preload="none" playsinline width="1920" height="1080" style="width:100%;height:auto" poster="img/video_poster.jpg"><source src="https://vmfa224-skunkworks.github.io/KC-46-Pegasus/video/tanker-pack.mp4" type="video/mp4"><a href="https://vmfa224-skunkworks.github.io/KC-46-Pegasus/video/tanker-pack.mp4">Download the video</a></video><figcaption>The KC-46A Pegasus, the A330 MRTT and the KC-10A Extender, captured in DCS World (1:32). Music: &ldquo;Into The Wilds&rdquo; by <a href="https://www.scottbuckley.com.au">Scott Buckley</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened and faded.</figcaption></figure>
+
+<h2>Gallery</h2>
+<div class="gallery">
+<figure><img loading="lazy" src="img/boom-rcaf.jpg" width="1920" height="1080" alt="A330 MRTT in RCAF colors with the boom in an A-10C II"><figcaption>Boom refueling, RCAF CC-330 Husky livery</figcaption></figure>
+<figure><img loading="lazy" src="img/boom-side.jpg" width="1600" height="900" alt="A330 MRTT in RCAF colors refueling an A-10C II, seen from the side"><figcaption>Boom lowered and extended</figcaption></figure>
+<figure><img loading="lazy" src="img/basket.jpg" width="1920" height="1080" alt="Basket of the A330 MRTT on the probe of an F/A-18C"><figcaption>F/A-18C in the basket</figcaption></figure>
+<figure><img loading="lazy" src="img/pod.jpg" width="1440" height="810" alt="Wing pod of the A330 MRTT with its turbine and the hose"><figcaption>Wing pod with the hose out, RAAF KC-30A livery</figcaption></figure>
+<figure><img loading="lazy" src="img/night-tail.jpg" width="1920" height="1080" alt="Tail of the A330 MRTT at night with the fin lit and an A-10C II on the boom"><figcaption>Fin lights at night</figcaption></figure>
+<figure><img loading="lazy" src="img/night-boom.jpg" width="1920" height="1080" alt="A330 MRTT and A-10C II at night above a coast"><figcaption>Night refueling</figcaption></figure>
+<figure><img loading="lazy" src="img/runway.jpg" width="1920" height="1080" alt="A330 MRTT on the runway against the sun"><figcaption>On the runway</figcaption></figure>
+<figure><img loading="lazy" src="img/takeoff.jpg" width="1920" height="1080" alt="A330 MRTT climbing away from an airfield"><figcaption>After takeoff</figcaption></figure>
+<figure><img loading="lazy" src="img/boom-sunset.jpg" width="1760" height="990" alt="A330 MRTT refueling an A-10C II against the low sun"><figcaption>Against the low sun</figcaption></figure>
+</div>
+<p style="margin-top:14px">All images were captured in DCS World.</p>
+
+<h2>Installation</h2>
+<ol>
+<li>Download the latest release and close DCS.</li>
+<li>If an earlier TEST package of this mod is installed, uninstall it in Open Mod Manager. The type and livery names are unchanged.</li>
+<li>Install the package. In Open Mod Manager, add the <code>.ozp</code> file to the library of your <code>Saved Games\DCS</code> channel and install it.
+For a manual installation, extract the <code>.ozp</code> file (a ZIP archive) and copy <code>Mods/aircraft/V224_A330MRTT</code> from the <code>V224_A330MRTT</code> folder to <code>Saved Games\DCS\Mods\aircraft</code>.</li>
+<li>Start DCS.</li>
+</ol>
+<p class="rule">In multiplayer, <strong>the server and all clients must run the same version</strong>.</p>
+
+<h2>Mission design</h2>
+<p>Both types are configured like any other tanker, with the Refueling task. <strong>A330 MRTT</strong> (type name <code>V224_A330MRTT</code>) refuels aircraft with a probe, such as the F/A-18C, two at a time. <strong>A330 MRTT (boom)</strong> (<code>V224_A330MRTT_BOOM</code>) refuels aircraft with a receptacle, such as the F-16C and the A-10C II.</p>
+<p><strong>Refueling track.</strong> A good starting point is 300 knots indicated at 20,000 ft. In tests, the full aircraft flew a racetrack there with 29&deg; of bank. The F/A-18C received fuel at 275 knots, the A-10C II at 208 knots and 15,000 ft.</p>
+<p><strong>Pilot director lights.</strong> Two strips under the forward belly show the correction to fly. The left strip is up and down, the right strip is fore and aft. A lamp near <code>U</code> means fly up, near <code>D</code> down, near <code>F</code> forward, near <code>A</code> aft. Green in the middle is the right position.</p>
+<p><strong>Takeoff and landing.</strong> In tests, a full aircraft (233 t) lifted off after a ground run of 1,860 m (6,100 ft). Plan to land at 182 t or less, which is about 57 t of fuel. The game removes the aircraft after it has slowed to taxi speed if the airfield has no parking stand wide enough (wingspan 60.3 m).</p>
+
+<h2>Test status</h2>
+<p>The results come from test builds before 1.0.0. With AI-controlled aircraft: takeoffs at 136, 170 and 233 t, landings at 136 and 183 t, two F/A-18C on the hoses at the same time, and F-16C, F-117A and A-10C II on the boom.</p>
+<p>A player has refueled an F-16C from the boom, and a player has refueled an F/A-18C from a wing pod hose. Please report problems through the <a href="https://github.com/vmfa224-skunkworks/A330-MRTT/issues">issue tracker</a>.</p>
+
+<h2>Known issues</h2>
+<ul>
+<li>The engine fans and pod turbines stand still on the ground and while the landing gear is down.</li>
+<li>The game removes the aircraft after a landing where no parking stand is wide enough (wingspan 60.3 m).</li>
+<li>Flaps, slats, ailerons, spoilers, rudder and elevators do not move.</li>
+<li>The RAAF livery has the same Rolls-Royce engines as the RCAF livery. The real KC-30A has General Electric engines.</li>
+<li>The colors and letters of the pilot director lights are our choice; we found no source for the real ones.</li>
+</ul>
+
+<h2>Source</h2>
+<p>The 3D model is generated by Python scripts in Blender. The scripts, the dimensions with their sources and the build instructions are available <a href="https://github.com/vmfa224-skunkworks/A330-MRTT">on GitHub</a>.</p>
+
+<h2>More from VMFA-224 Skunkworks</h2>
+<ul>
+<li><a href="https://github.com/vmfa224-skunkworks/KC-46-Pegasus">KC-46A Pegasus</a> and <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender">KC-10A Extender</a>: two more AI tankers</li>
+<li><a href="https://github.com/vmfa224-skunkworks/MQ-25-Stingray">MQ-25 Stingray</a>: an AI carrier-based tanker</li>
+<li><a href="https://skunkworks.v224.org/projects/aegis/">AEGIS IADS</a>: an integrated air defense network for DCS World missions, in a single script</li>
+<li><a href="https://skunkworks.v224.org/">All projects and documentation</a></li>
+</ul>
+</main>
+
+<footer>
+<p>Copyright (C) 2026 VMFA-224 Skunkworks contributors. Free and open source, <a href="https://github.com/vmfa224-skunkworks/A330-MRTT/blob/main/LICENSE">coffeeware</a>.
+<a href="https://github.com/vmfa224-skunkworks/A330-MRTT/blob/main/NOTICE.md">Notice</a>.</p>
+<p>THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.</p>
+</footer>
+</body>
+</html>
